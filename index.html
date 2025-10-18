@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kila News - Sepak Bola Spanyol 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f2f4f7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #452db3;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    .search-bar {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .search-bar input {
+      width: 60%;
+      max-width: 400px;
+      padding: 12px 15px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      outline: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .search-bar input:focus {
+      border-color: #0066cc;
+      box-shadow: 0 2px 8px rgba(0,102,204,0.3);
+    }
+
+    .container-news {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 0 20px 40px;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: #333;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .btn-read {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      margin-top: 10px;
+      padding: 8px 15px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .btn-read:hover {
+      background-color: #004c99;
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    footer a {
+      color: #66b2ff;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Kila News</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active"><a class="nav-link" href="#">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">La Liga</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Real Madrid</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Barcelona</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Berita Sepak Bola Spanyol Terbaru 2025</h1>
+  </header>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Cari berita sepak bola Spanyol...">
+  </div>
+
+  <!-- Berita -->
+  <div class="container-news" id="newsContainer">
+
+    <div class="card">
+      <img src="images/real madrid.jpg" alt="Real Madrid Juara">
+      <div class="card-content">
+        <h2>1. Real Madrid Juara La Liga 2025 Setelah Duel Sengit dengan Barcelona</h2>
+        <p>Real Madrid memastikan gelar juara La Liga musim 2024/25 setelah menang 2-1 atas Barcelona. Gol kemenangan dicetak oleh Vinícius Jr. di menit ke-84. Jude Bellingham juga tampil gemilang dengan 24 gol musim ini.</p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/barcelona.jpg" alt="Barcelona Youth">
+      <div class="card-content">
+        <h2>2. Barcelona Andalkan Pemain Muda untuk Musim Depan</h2>
+        <p>Pelatih Xavi Hernández menegaskan akan memberi lebih banyak menit bermain bagi pemain muda seperti Lamine Yamal dan Gavi untuk menghadapi musim 2025/26 yang padat.</p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/laliga-var.jpg" alt="La Liga Trophy">
+      <div class="card-content">
+        <h2>3. La Liga 2025 Siap Terapkan Teknologi VAR Generasi Baru</h2>
+        <p>Federasi Sepak Bola Spanyol mengumumkan pembaruan sistem VAR yang lebih cepat dan akurat untuk mengurangi kesalahan wasit di musim 2025/26 mendatang.</p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/bernabeu-renovasi.jpg" alt="Stadion Bernabeu">
+      <div class="card-content">
+        <h2>4. Renovasi Santiago Bernabéu Resmi Rampung Tahun Ini</h2>
+        <p>Stadion kebanggaan Real Madrid kini memiliki atap geser dan layar 360 derajat, menjadikannya salah satu stadion paling modern di dunia tahun 2025.</p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+
+    
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Kila News. Semua hak dilindungi.</p>
+    <p>
+      <a href="#">Tentang Kami</a> |
+      <a href="#">Kontak</a> |
+      <a href="#">Privasi</a>
+    </p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  
